@@ -18,13 +18,14 @@ window.PACE = {
     { date: "2026-10-13", units: 16 },
     { date: "2026-10-17", units: 3 },
     { date: "2026-11-04", units: 3 },
-    { date: "2026-11-15", units: 3 }
+    { date: "2026-11-15", units: 3 },
+    { date: "2026-12-23", units: 3 }
   ],
 
-  current: { units: 3, goal: "2026-11-28" },
+  current: { units: 3, goal: "2027-01-03" },
 
   week: {
-    of: "2026-11-23",
-    hours: [1, 0, 0, 0, 0, 0, 0],
+    of: "2026-12-21",
+    hours: [2, 1, 3, 0, 0, 0, 0],
   },
 };
